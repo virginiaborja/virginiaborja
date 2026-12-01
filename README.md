@@ -20,4 +20,4 @@ Python · C++ · JavaScript · SQL · FastAPI · React · pandas · PyTorch · M
 - **[Solar System Simulation](https://github.com/virginiaborja/solar-system-opengl)**: real-time 3D solar system in C++/OpenGL with GLSL shaders, Phong lighting and elliptical orbits.
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/virginia-borja-6930982a6/) · [Résumé](https://virginiaborja.github.io/virginiaborja.resume/)
+[LinkedIn](https://www.linkedin.com/in/virginia-borja-6930982a6/) · [Résumé](https://virginiaborja.github.io/virginiaborja.resume/) · [Portfolio](https://virginiaborja.github.io/webdeveloper/) 
