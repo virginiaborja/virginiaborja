@@ -14,10 +14,10 @@ I'm looking for full-time roles in software engineering, AI/ML, or data science 
 Python · C++ · JavaScript · SQL · FastAPI · React · pandas · PyTorch · MySQL · AWS · OpenGL/GLSL · Git
 
 ### Featured projects
+- **[SheetSight](https://github.com/virginiaborja/sheetsight-showcase)**: drop in a spreadsheet or bank statement and get an interactive financial dashboard. FastAPI + pandas + React/Vite, with per-institution parsers, PDF/PPTX export and EN/PT support. All math is deterministic pandas; the LLM never computes a number. (Source private.)
 - **[Line of Credit Manager](https://github.com/virginiaborja/line-of-credit-manager)**: full-stack line-of-credit tracker. Vanilla JS SPA, Node/Express + MySQL API with bcrypt auth, Android build via Cordova.
 - **[Professional Tennis Analytics Database](https://github.com/virginiaborja/tennis-analytics-database)**: one relational schema implemented in MySQL and Microsoft Access, with a Python ETL and 16 analytical SQL views.
 - **[Solar System Simulation](https://github.com/virginiaborja/solar-system-opengl)**: real-time 3D solar system in C++/OpenGL with GLSL shaders, Phong lighting and elliptical orbits.
-- **[Drawing Program](https://github.com/virginiaborja/drawing-program-csharp)**: desktop paint app in C# WinForms with GDI+.
 
 <!-- SheetSight showcase: add when live -->
 
