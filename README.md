@@ -1,4 +1,4 @@
-# Hi, I'm Virginia Borja 👋
+# Hi, I'm Virginia 👋
 
 I'm originally from Brazil, now living in West Palm Beach, FL, and I speak Portuguese, English, and Spanish.
 
