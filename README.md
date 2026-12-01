@@ -1,8 +1,14 @@
-# Hi, I'm Virginia 👋
+# Hi, I'm Virginia Borja 👋
 
-M.S. Computer Science (AI) student at Palm Beach Atlantic University, graduating May 2027. B.S. in Computer Science with a Business minor (Summa Cum Laude, finished in 3 years). AI & Software Engineering intern at Inter (Summer 2026). NCAA Division II women's tennis team captain. From Brazil · Portuguese, English, Spanish.
+I'm originally from Brazil, now living in West Palm Beach, FL, and I speak Portuguese, English, and Spanish.
 
-Looking for full-time **Software Engineering, AI/ML or Data** roles starting July 2027 (South Florida or open to relocation).
+I'm currently pursuing a Master of Science in Computer Science at Palm Beach Atlantic University, specializing in Artificial Intelligence, with an expected graduation in May 2027 (4.0 GPA). I also completed my Bachelor's in Computer Science with a minor in Business Administration at PBA in three years, graduating with Summa Cum Laude honors (3.98 GPA).
+
+Through internships and professional experience, I've built a strong foundation in software engineering, artificial intelligence, and web development, along with business management experience. This summer at Inter & Co, I developed an internal AI agent that answers questions about operational metrics in plain language and built LLM-based applications for the Product Engineering International team. At PBA, I build and maintain university websites and created a ChatGPT-powered assistant that speeds up web request approvals. I work mainly with Python, C++, Java, JavaScript, and SQL, along with HTML/CSS, FastAPI, React, and PyTorch.
+
+As an NCAA Division II tennis athlete and team captain, I've developed strong teamwork, leadership, discipline, and time management skills, qualities I bring into both academic and professional environments.
+
+I'm looking for full-time roles in software engineering, AI/ML, or data science starting July 2027, ideally in South Florida and open to relocation. Feel free to connect!
 
 ### Tech
 Python · C++ · JavaScript · SQL · FastAPI · React · pandas · PyTorch · MySQL · AWS · OpenGL/GLSL · Git
