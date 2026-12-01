@@ -19,7 +19,5 @@ Python · C++ · JavaScript · SQL · FastAPI · React · pandas · PyTorch · M
 - **[Professional Tennis Analytics Database](https://github.com/virginiaborja/tennis-analytics-database)**: one relational schema implemented in MySQL and Microsoft Access, with a Python ETL and 16 analytical SQL views.
 - **[Solar System Simulation](https://github.com/virginiaborja/solar-system-opengl)**: real-time 3D solar system in C++/OpenGL with GLSL shaders, Phong lighting and elliptical orbits.
 
-<!-- SheetSight showcase: add when live -->
-
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/virginia-borja-6930982a6/) · [Résumé](https://virginiaborja.github.io/resume/)
